@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartSuggest | Autocomplete Engine</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <header>
+            <div class="logo">Smart<span>Suggest</span></div>
+            <div class="status">
+                <span class="dot"></span> Engine Active
+            </div>
+        </header>
+
+        <section class="hero">
+            <p class="tagline">INTELLIGENT SEARCH TECHNOLOGY</p>
+
+            <h1>Find anything.<br>
+                <span>Instantly.</span>
+            </h1>
+
+            <p class="description">
+                Experience intelligent autocomplete powered by
+                Trie, Max Heap and personalized search history.
+            </p>
+        </section>
+
+        <section class="search-section">
+
+            <label for="searchInput">SEARCH SOMETHING</label>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Start typing here..."
+                    autocomplete="off"
+                >
+
+                <span class="shortcut">LIVE</span>
+            </div>
+
+            <div id="suggestionBox" class="suggestion-box"></div>
+
+            <p class="hint">
+                Type a word to discover intelligent suggestions.
+            </p>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span class="stat-icon">⌘</span>
+                <h2>Trie</h2>
+                <p>Prefix Search</p>
+                <span class="stat-value">ACTIVE</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">↗</span>
+                <h2>Max Heap</h2>
+                <p>Top 5 Ranking</p>
+                <span class="stat-value">ACTIVE</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">◈</span>
+                <h2>Hash Map</h2>
+                <p>User History</p>
+                <span class="stat-value">ACTIVE</span>
+            </div>
+
+        </section>
+
+        <section class="history-section">
+
+            <div class="history-heading">
+                <h2>Recent Searches</h2>
+                <span>PERSONALIZED</span>
+            </div>
+
+            <div id="historyBox" class="history-box">
+                No recent searches yet.
+            </div>
+
+        </section>
+
+        <footer>
+            <p>SmartSuggest Engine | Trie + Max Heap + Hash Map</p>
+            <p>Built with Python and Flask</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
